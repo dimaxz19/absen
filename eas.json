@@ -1,0 +1,14 @@
+{
+  "build": {
+    "development": {},
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "cli": {
+    "appVersionSource": "remote"
+  }
+}
